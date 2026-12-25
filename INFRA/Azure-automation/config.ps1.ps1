@@ -90,7 +90,7 @@ Configuration DscMetaConfigs
  # TODO: edit the below as needed for your use case
 $Params = @{
      RegistrationUrl = 'https://48c66e92-f2eb-41b5-b656-d80714edd870.agentsvc.ne.azure-automation.net/accounts/48c66e92-f2eb-41b5-b656-d80714edd870';
-     RegistrationKey = 'mqVTA2tgXC2yrvDIr/anS1TUQdWfSUmjVKFJc5+z9uvgNrwR/WW9UbE1bqBwZvj0bQzJrzoHd9dmRlX/vHTrHw==';
+     RegistrationKey = 'ROTATED-REDACTED';
      ComputerName = @('demovm');
      NodeConfigurationName = 'NewConfig.AllNodes';
      RefreshFrequencyMins = 30;
